@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36603.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "inventory-kevin", "inventory-kevin\inventory-kevin.csproj", "{1A491BD7-1D8F-4470-9084-46FDB79F0645}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1A491BD7-1D8F-4470-9084-46FDB79F0645}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1A491BD7-1D8F-4470-9084-46FDB79F0645}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1A491BD7-1D8F-4470-9084-46FDB79F0645}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1A491BD7-1D8F-4470-9084-46FDB79F0645}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7C03E9BD-585F-4BA9-B207-C12836707FC5}
+	EndGlobalSection
+EndGlobal

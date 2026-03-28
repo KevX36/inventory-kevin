@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\nscc_work\\inventory-kevin\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1A491BD7-1D8F-4470-9084-46FDB79F0645}|inventory-kevin\\inventory-kevin.csproj|c:\\nscc_work\\inventory-kevin\\inventory-kevin\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A491BD7-1D8F-4470-9084-46FDB79F0645}|inventory-kevin\\inventory-kevin.csproj|solutionrelative:inventory-kevin\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A491BD7-1D8F-4470-9084-46FDB79F0645}|inventory-kevin\\inventory-kevin.csproj|c:\\nscc_work\\inventory-kevin\\inventory-kevin\\inventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A491BD7-1D8F-4470-9084-46FDB79F0645}|inventory-kevin\\inventory-kevin.csproj|solutionrelative:inventory-kevin\\inventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A491BD7-1D8F-4470-9084-46FDB79F0645}|inventory-kevin\\inventory-kevin.csproj|c:\\nscc_work\\inventory-kevin\\inventory-kevin\\inventoryslot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A491BD7-1D8F-4470-9084-46FDB79F0645}|inventory-kevin\\inventory-kevin.csproj|solutionrelative:inventory-kevin\\inventoryslot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A491BD7-1D8F-4470-9084-46FDB79F0645}|inventory-kevin\\inventory-kevin.csproj|c:\\nscc_work\\inventory-kevin\\inventory-kevin\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A491BD7-1D8F-4470-9084-46FDB79F0645}|inventory-kevin\\inventory-kevin.csproj|solutionrelative:inventory-kevin\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A491BD7-1D8F-4470-9084-46FDB79F0645}|inventory-kevin\\inventory-kevin.csproj|c:\\nscc_work\\inventory-kevin\\inventory-kevin\\hammer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A491BD7-1D8F-4470-9084-46FDB79F0645}|inventory-kevin\\inventory-kevin.csproj|solutionrelative:inventory-kevin\\hammer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A491BD7-1D8F-4470-9084-46FDB79F0645}|inventory-kevin\\inventory-kevin.csproj|c:\\nscc_work\\inventory-kevin\\inventory-kevin\\wizardhat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A491BD7-1D8F-4470-9084-46FDB79F0645}|inventory-kevin\\inventory-kevin.csproj|solutionrelative:inventory-kevin\\wizardhat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A491BD7-1D8F-4470-9084-46FDB79F0645}|inventory-kevin\\inventory-kevin.csproj|c:\\nscc_work\\inventory-kevin\\inventory-kevin\\coin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A491BD7-1D8F-4470-9084-46FDB79F0645}|inventory-kevin\\inventory-kevin.csproj|solutionrelative:inventory-kevin\\coin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\nscc_work\\inventory-kevin\\inventory-kevin\\Program.cs",
+              "RelativeDocumentMoniker": "inventory-kevin\\Program.cs",
+              "ToolTip": "C:\\nscc_work\\inventory-kevin\\inventory-kevin\\Program.cs",
+              "RelativeToolTip": "inventory-kevin\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T13:38:34.333Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Inventory.cs",
+              "DocumentMoniker": "C:\\nscc_work\\inventory-kevin\\inventory-kevin\\Inventory.cs",
+              "RelativeDocumentMoniker": "inventory-kevin\\Inventory.cs",
+              "ToolTip": "C:\\nscc_work\\inventory-kevin\\inventory-kevin\\Inventory.cs",
+              "RelativeToolTip": "inventory-kevin\\Inventory.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAAwDoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T14:35:34.31Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "InventorySlot.cs",
+              "DocumentMoniker": "C:\\nscc_work\\inventory-kevin\\inventory-kevin\\InventorySlot.cs",
+              "RelativeDocumentMoniker": "inventory-kevin\\InventorySlot.cs",
+              "ToolTip": "C:\\nscc_work\\inventory-kevin\\inventory-kevin\\InventorySlot.cs",
+              "RelativeToolTip": "inventory-kevin\\InventorySlot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T14:33:45.235Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Hammer.cs",
+              "DocumentMoniker": "C:\\nscc_work\\inventory-kevin\\inventory-kevin\\Hammer.cs",
+              "RelativeDocumentMoniker": "inventory-kevin\\Hammer.cs",
+              "ToolTip": "C:\\nscc_work\\inventory-kevin\\inventory-kevin\\Hammer.cs",
+              "RelativeToolTip": "inventory-kevin\\Hammer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T14:25:57.853Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "WizardHat.cs",
+              "DocumentMoniker": "C:\\nscc_work\\inventory-kevin\\inventory-kevin\\WizardHat.cs",
+              "RelativeDocumentMoniker": "inventory-kevin\\WizardHat.cs",
+              "ToolTip": "C:\\nscc_work\\inventory-kevin\\inventory-kevin\\WizardHat.cs",
+              "RelativeToolTip": "inventory-kevin\\WizardHat.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAMwAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T14:22:42.537Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Coin.cs",
+              "DocumentMoniker": "C:\\nscc_work\\inventory-kevin\\inventory-kevin\\Coin.cs",
+              "RelativeDocumentMoniker": "inventory-kevin\\Coin.cs",
+              "ToolTip": "C:\\nscc_work\\inventory-kevin\\inventory-kevin\\Coin.cs",
+              "RelativeToolTip": "inventory-kevin\\Coin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T14:07:23.155Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Item.cs",
+              "DocumentMoniker": "C:\\nscc_work\\inventory-kevin\\inventory-kevin\\Item.cs",
+              "RelativeDocumentMoniker": "inventory-kevin\\Item.cs",
+              "ToolTip": "C:\\nscc_work\\inventory-kevin\\inventory-kevin\\Item.cs",
+              "RelativeToolTip": "inventory-kevin\\Item.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T13:59:48.291Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
